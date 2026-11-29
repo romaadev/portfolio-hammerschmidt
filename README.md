@@ -2,7 +2,7 @@
 
 Portfolio d'un étudiant en BUT MMI (Métiers du Multimédia et de l'Internet) à Dijon, à la recherche d'un stage web de 8 à 12 semaines à partir du 25 janvier. Il présente mon parcours, mes compétences et mes projets, avec quelques surprises : des succès à débloquer et une roulette qui choisit un projet au hasard.
 
-**Voir le site : https://ton-pseudo.github.io/portfolio-hammerschmidt/** *(à remplacer par l'adresse réelle une fois GitHub Pages activé)*
+**Voir le site : https://romaadev.github.io/portfolio-hammerschmidt/**
 
 ## Ce que contient le site
 
