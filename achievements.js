@@ -11,7 +11,7 @@
     { id: "convictions", name: "Esprit de conviction", desc: "Découvrir mes convictions : open source, accessibilité, éco-web." },
     { id: "galerie", name: "Galerie complète", desc: "Parcourir les projets jusqu’au dernier." },
     { id: "de", name: "Coup de dé", desc: "Faire tourner la roulette des projets une fois." },
-    { id: "gambling", name: "Accro au gambling", desc: "Faire tourner la roulette des projets 10 fois." },
+    { id: "gambling", secret: true, name: "Accro au gambling", desc: "Faire tourner la roulette des projets 10 fois.", hint: "Certains ne savent pas s’arrêter après un seul tour." },
     { id: "cv", name: "Dans le CV", desc: "Télécharger mon CV." },
     { id: "contact", name: "Prise de contact", desc: "Cliquer sur mon e-mail ou copier l’adresse." },
     { id: "reseau", name: "Réseau", desc: "Ouvrir mon profil LinkedIn." },
@@ -222,7 +222,7 @@
       var status = document.createElement("p");
       status.className = "meta";
       status.textContent = got ? "Débloqué le " + new Date(got).toLocaleDateString("fr-FR")
-        : "Verrouillé" + (t.id === "gambling" ? " · " + Math.min(state.r || 0, 10) + "/10 tours" : "");
+        : "Verrouillé";
       body.appendChild(title); body.appendChild(desc); body.appendChild(status);
       li.appendChild(icon); li.appendChild(body);
       list.appendChild(li);
