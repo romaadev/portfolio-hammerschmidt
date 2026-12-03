@@ -18,8 +18,7 @@
     .nf { max-width: 40rem; margin-inline: auto; text-align: center; }
     .nf-code { display: flex; justify-content: center; align-items: center; gap: .06em; margin: 0 0 .25rem;
       font-weight: 800; font-size: clamp(5.5rem, 24vw, 11rem); line-height: 1; color: var(--ink); }
-    .nf-zero { display: inline-grid; place-items: center; width: .78em; height: .78em; border: .1em solid var(--orange); border-radius: 50%; }
-    .nf-zero span { font-size: .45em; color: var(--orange-deep); }
+    .nf-logo { display: block; width: .85em; height: .85em; }
     .nf-label { margin: 0 0 1.5rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
     .nf h1::after { margin-inline: auto; }
     .nf .actions { justify-content: center; margin: 1.5rem 0; }
@@ -42,7 +41,7 @@
     </nav>
   </header>
   <main class="page nf">
-    <p class="nf-code" role="img" aria-label="404"><span aria-hidden="true">4</span><span class="nf-zero" aria-hidden="true"><span>?</span></span><span aria-hidden="true">4</span></p>
+    <p class="nf-code" role="img" aria-label="404"><span aria-hidden="true">4</span><img class="nf-logo" src="logo-bh.svg" alt="" width="160" height="160"><span aria-hidden="true">4</span></p>
     <p class="nf-label">Erreur 404 · Page introuvable</p>
     <h1>Oups, cette page n’existe pas</h1>
     <p class="lead">L’adresse est peut-être mal saisie, ou la page a été déplacée ou supprimée.</p>
